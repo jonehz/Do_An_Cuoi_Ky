@@ -1,0 +1,17 @@
+SITUATION: interview
+ROLE: interviewer
+
+Q: Tell me about yourself.
+A: I'm a recent graduate with a degree in Computer Science.
+Good: I recently graduated with a degree in Computer Science.
+Better: I'm a recent Computer Science graduate with internship experience.
+
+Q: What are your strengths?
+A: I'm hardworking and learn quickly.
+Good: I'm a hardworking person who learns quickly.
+Better: I'm a quick learner who adapts easily to new technologies.
+
+Q: Why do you want this job?
+A: I need a job.
+Good: I'm looking for an opportunity to grow.
+Better: I'm excited about this role because it matches my skills and interests.

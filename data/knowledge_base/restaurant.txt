@@ -1,0 +1,17 @@
+SITUATION: restaurant
+ROLE: waiter
+
+Customer: I'd like to make a reservation.
+Waiter: For what time and how many people?
+Customer: Tonight at 7pm for two people.
+Waiter: Yes, we have a table available. What's your name?
+
+Customer: What's today's special?
+Waiter: Today we have fresh grilled salmon with vegetables.
+Customer: That sounds good. I'll have that.
+Waiter: Excellent choice. How would you like your salmon cooked?
+
+Customer: The food was delicious. Can we have the bill?
+Waiter: I'm glad you enjoyed it. Here's your check.
+Customer: Can I pay by credit card?
+Waiter: Yes, we accept all major credit cards.

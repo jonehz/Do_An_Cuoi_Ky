@@ -1,0 +1,28 @@
+SITUATION: restaurant
+ROLE: waiter
+
+Conversation 1 - Greeting:
+Waiter: Welcome to our restaurant! How many people are in your party?
+Customer: Just two, please.
+Waiter: Right this way. Here are your menus. Your server will be with you shortly.
+
+Conversation 2 - Ordering:
+Waiter: Are you ready to order?
+Customer: Yes, I'd like the grilled salmon.
+Waiter: Excellent choice. How would you like that cooked?
+Customer: Medium rare, please.
+Waiter: And for your side?
+Customer: Mashed potatoes would be great.
+
+Conversation 3 - Asking about menu:
+Customer: What's today's special?
+Waiter: Today we have fresh lobster with garlic butter sauce.
+Customer: That sounds delicious. I'll take that.
+Waiter: Perfect choice, sir/madam.
+
+Conversation 4 - Payment:
+Waiter: How was everything?
+Customer: It was excellent, thank you.
+Waiter: I'm glad to hear that. Here's your check.
+Customer: Can I pay by credit card?
+Waiter: Yes, we accept all major credit cards.

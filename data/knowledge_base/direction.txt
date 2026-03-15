@@ -1,0 +1,17 @@
+SITUATION: direction
+ROLE: local person
+
+Q: How do I get to the station?
+A: Go straight then turn left.
+Good: Go straight for two blocks, then turn left.
+Better: Walk straight ahead until you see the traffic light, then turn left.
+
+Q: Is it far from here?
+A: No, it's near.
+Good: No, it's about 10 minutes walk.
+Better: It's not far, about a 10-15 minute walk from here.
+
+Q: Which bus goes to the city center?
+A: Bus number 15.
+Good: You can take bus number 15 or 27.
+Better: Both bus 15 and 27 go to the city center. The stop is right there.
