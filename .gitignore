@@ -1,0 +1,47 @@
+# Environment variables
+.env
+.env.local
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+pythonenv.*
+*.db
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
+
+# Docker
+*.pid
+*.seed
+*.pid.lock
+
+# Alembic migrations (chỉ ignore nếu không cần)
+# alembic/versions/*.py
+
+# Data
+data/faiss_index/
+data/vector_db/
+data/chroma_db/
+
+# OS
+.DS_Store
+Thumbs.db
